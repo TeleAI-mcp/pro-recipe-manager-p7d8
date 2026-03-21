@@ -1,2 +1,3 @@
-# pro-recipe-manager-p7d8
-Automated issue comment bot repository
+# Pro Recipe Manager P7D8
+
+Automated issue comment bot repository.
